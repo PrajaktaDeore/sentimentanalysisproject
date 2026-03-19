@@ -1,0 +1,163 @@
+{
+  "info": {
+    "name": "Sentiment Analysis Backend",
+    "_postman_id": "8f7c2e4f-7ab8-4c7d-a6e6-8f5d0e9a9b10",
+    "description": "Postman collection for the Django backend APIs used in the sentiment analysis and research analyst workflow.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "item": [
+    {
+      "name": "Health Check",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/summary/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "summary"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Ingest Raw Bronze Headlines",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/ingest/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "ingest"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Process Bronze To Silver",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/process/?model_level={{model_level}}",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "process",
+            ""
+          ],
+          "query": [
+            {
+              "key": "model_level",
+              "value": "{{model_level}}"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Silver Headlines",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/headlines/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "headlines"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Gold Summary",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/summary/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "summary"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Company Sentiment",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/company-sentiment/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "company-sentiment"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Research Report",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/research-report/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "research-report"
+          ]
+        }
+      }
+    },
+    {
+      "name": "Get Analyst Report",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "{{base_url}}/api/analyst-report/",
+          "host": [
+            "{{base_url}}"
+          ],
+          "path": [
+            "api",
+            "analyst-report"
+          ]
+        }
+      }
+    }
+  ],
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8000"
+    },
+    {
+      "key": "model_level",
+      "value": "finbert"
+    }
+  ]
+}

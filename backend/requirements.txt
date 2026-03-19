@@ -1,0 +1,11 @@
+beautifulsoup4
+django
+djangorestframework
+google-generativeai
+openai
+python-dotenv
+requests
+reportlab
+torch
+transformers
+yfinance
